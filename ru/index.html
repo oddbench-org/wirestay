@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wirestay: буфер обмена, файлы и уведомления между вашими устройствами</title>
+<meta name="description" content="Wirestay связывает телефон на Android с компьютерами на macOS, Linux и Windows в вашей локальной сети: общий буфер обмена, файлы и ссылки, уведомления телефона на компьютере. Постквантовое шифрование, без учётной записи и облака. Открытый код.">
+<link rel="canonical" href="https://wirestay.app/ru/">
+<link rel="alternate" hreflang="en" href="https://wirestay.app/">
+<link rel="alternate" hreflang="ru" href="https://wirestay.app/ru/">
+<link rel="alternate" hreflang="x-default" href="https://wirestay.app/">
+<meta name="theme-color" content="#f3f5f1">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wirestay">
+<meta property="og:title" content="Wirestay: ваши устройства на одном тихом проводе">
+<meta property="og:description" content="Общий буфер обмена, файлы и ссылки, уведомления телефона на компьютере. Android, macOS, Linux, Windows. Постквантовое шифрование, без облака.">
+<meta property="og:url" content="https://wirestay.app/ru/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://wirestay.app/assets/og-ru.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Wirestay",
+  "url": "https://wirestay.app/ru/",
+  "description": "Связывает телефон на Android с компьютерами на macOS, Linux и Windows в вашей локальной сети: общий буфер обмена, файлы и ссылки, уведомления телефона на компьютере. Постквантовое шифрование, без учётной записи и облака.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android, macOS, Linux, Windows",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "codeRepository": "https://github.com/yujinio/wirestay",
+  "inLanguage": ["ru", "en"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="frame top">
+  <a class="mark" href="./" aria-label="Wirestay, главная">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#17202B"/><path d="M5 20c5 0 5-8 11-8s6 8 11 8" fill="none" stroke="#3BB3A2" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="12" r="3" fill="#E9B82E"/></svg>
+    Wirestay
+  </a>
+  <nav aria-label="Сайт">
+    <span class="lang"><a href="../" lang="en" hreflang="en">EN</a> / <a href="./" aria-current="true" lang="ru" hreflang="ru">RU</a></span>
+    <a class="gh" href="https://github.com/yujinio/wirestay">GitHub</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="frame hero">
+    <h1>Ваши устройства на одном тихом проводе</h1>
+    <p class="lead">Wirestay связывает телефон на Android с компьютерами на Mac, Linux и Windows через вашу собственную сеть. Скопировали на одном — вставили на другом. Отправляйте файлы и ссылки. Уведомления телефона видны на компьютере. Без учётной записи и облака.</p>
+    <div class="actions">
+      <a class="button" href="https://github.com/yujinio/wirestay">Следить на GitHub</a>
+      <p class="status">Ранний прототип, для ежедневного использования пока не готов</p>
+    </div>
+
+    <figure class="devices" aria-label="Телефон, ноутбук и настольный компьютер, соединённые одним проводом">
+      <svg viewBox="0 0 1000 250" role="img" aria-hidden="true">
+        <path class="cable draw" pathLength="1" d="M2 250 C 2 214, 75 236, 75 196"/>
+        <path class="cable draw" pathLength="1" id="wire"
+          d="M75 196 C 75 244, 230 244, 300 218 S 395 186, 418 186 L 622 186 C 690 186, 720 236, 800 230 S 885 214, 900 200"/>
+        <g class="phone">
+          <rect class="outline" x="40" y="36" width="70" height="140" rx="14"/>
+          <rect class="screen" x="49" y="50" width="52" height="106" rx="4"/>
+          <rect class="plug" x="68" y="176" width="14" height="20" rx="3"/>
+        </g>
+        <g class="laptop">
+          <rect class="outline" x="436" y="62" width="168" height="110" rx="8"/>
+          <rect class="screen" x="448" y="74" width="144" height="86" rx="3"/>
+          <path class="outline" d="M414 172 H 626 L 616 186 H 424 Z"/>
+        </g>
+        <g class="desktop">
+          <rect class="outline" x="818" y="40" width="164" height="114" rx="8"/>
+          <rect class="screen" x="830" y="52" width="140" height="90" rx="3"/>
+          <path class="outline" d="M900 154 V 190 M 866 200 H 934"/>
+        </g>
+        <circle class="packet" r="7" cx="0" cy="0" opacity="0">
+          <set attributeName="opacity" to="1" begin="1.8s"/>
+          <animateMotion dur="2.6s" begin="1.8s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".5 0 .3 1">
+            <mpath href="#wire"/>
+          </animateMotion>
+        </circle>
+        <text class="label" x="75" y="26" text-anchor="middle">Android</text>
+        <text class="label" x="520" y="50" text-anchor="middle">Mac</text>
+        <text class="label" x="900" y="28" text-anchor="middle">Linux или Windows</text>
+      </svg>
+    </figure>
+  </section>
+
+  <div class="frame">
+    <div class="rail">
+      <section class="stop" aria-labelledby="does">
+        <h2 id="does">Что умеет</h2>
+        <ul class="points">
+          <li>
+            <h3>Общий буфер обмена</h3>
+            <p>Скопируйте на компьютере и вставьте на телефоне или на другом компьютере. С телефона буфер отправляется, когда вы сами этого захотите.</p>
+          </li>
+          <li>
+            <h3>Файлы и ссылки</h3>
+            <p>Отправьте файл или ссылку на любое из ваших устройств. Файлы попадают в папку загрузок.</p>
+          </li>
+          <li>
+            <h3>Уведомления телефона</h3>
+            <p>Уведомления с телефона появляются на компьютере, за которым вы работаете.</p>
+          </li>
+        </ul>
+        <p class="platforms"><strong>Android, macOS, Linux и Windows.</strong> Любые два ваших устройства сопрягаются одинаково.</p>
+      </section>
+
+      <section class="stop" aria-labelledby="private">
+        <h2 id="private">Приватность заложена в основу</h2>
+        <ul class="points">
+          <li>
+            <h3>Постквантовое шифрование</h3>
+            <p>Каждое соединение — это QUIC с TLS 1.3 и гибридным обменом ключами X25519MLKEM768. Отката к классическому обмену нет, поэтому записанный сегодня трафик не расшифруют и потом.</p>
+          </li>
+          <li>
+            <h3>Сопряжение, которое можно проверить</h3>
+            <p>Устройства доверяют друг другу только после того, как вы один раз сверите отпечаток ключа. Несопряжённое устройство подключиться не сможет.</p>
+          </li>
+          <li>
+            <h3>Никого посередине</h3>
+            <p>Устройства общаются напрямую. Ни учётной записи, ни сервера, ни облачного хранилища. В журналы не попадает ни скопированное, ни текст уведомлений, ни имена файлов.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="stop" aria-labelledby="quiet">
+        <h2 id="quiet">Не мешает и не напоминает о себе</h2>
+        <p>Wirestay держит одно соединение и сам восстанавливает его, когда компьютер просыпается или телефон меняет сеть. Он задуман так, чтобы беречь батарею и трафик телефона и вести себя тихо в чужих сетях. Один порт UDP, больше ничего.</p>
+      </section>
+
+      <section class="stop" aria-labelledby="road">
+        <h2 id="road">Где проект сейчас</h2>
+        <ol class="road">
+          <li><span class="m">M0</span><h3>Прототип</h3><p><span class="now">Идёт сейчас.</span> Mac и телефон на Android обмениваются текстом по QUIC с постквантовым обменом ключами; измеряются расход батареи, трафик и восстановление связи.</p></li>
+          <li><span class="m">M1</span><h3>Ядро и протокол</h3><p>Два компьютера обмениваются буфером и файлами из командной строки.</p></li>
+          <li><span class="m">M2</span><h3>Приложения для Android и macOS</h3><p>Все функции первой версии, готово к ежедневному использованию.</p></li>
+          <li><span class="m">M3</span><h3>Linux</h3><p>Все функции, начиная с Fedora KDE.</p></li>
+          <li><span class="m">M4</span><h3>Windows</h3><p>Все функции.</p></li>
+          <li><span class="m">M5</span><h3>Выпуск 1.0</h3><p>Длительные испытания, документация и пакеты.</p></li>
+        </ol>
+      </section>
+
+      <section class="stop end" aria-labelledby="open">
+        <h2 id="open">Открытый код</h2>
+        <p>Wirestay — свободная программа под лицензией Apache 2.0. Код, протокол и ход работы — на GitHub.</p>
+        <div class="actions"><a class="button" href="https://github.com/yujinio/wirestay">Открыть репозиторий</a></div>
+      </section>
+    </div>
+
+    <footer class="foot">
+      <p>Wirestay</p>
+      <p><a href="../" lang="en" hreflang="en">This page in English</a></p>
+    </footer>
+  </div>
+</main>
+</body>
+</html>

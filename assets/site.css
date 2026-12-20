@@ -1,0 +1,223 @@
+/* Wirestay site. One idea: a single wire runs from the hero down the page;
+   every section hangs on it. Everything else stays quiet. */
+
+@font-face {
+  font-family: "Unbounded";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/unbounded-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Unbounded";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/unbounded-cyrillic.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Onest";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/onest-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Onest";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/onest-cyrillic.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+:root {
+  --paper: #f3f5f1;
+  --ink: #17202b;
+  --muted: #56616d;
+  --hairline: #cfd6d2;
+  --wire: #127a6e;
+  --wire-bright: #3bb3a2;
+  --signal: #e9b82e;
+
+  --display: "Unbounded", "Arial Black", system-ui, sans-serif;
+  --body: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --gutter: clamp(20px, 5vw, 64px);
+  --rail: 28px;            /* distance from the content edge to the wire */
+  --measure: 36rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 100%;
+  line-height: 1.55;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body { margin: 0; }
+
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { color: var(--wire); }
+:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; border-radius: 2px; }
+
+.skip {
+  position: absolute; left: -999px; top: 8px;
+  background: var(--ink); color: var(--paper); padding: 8px 12px;
+}
+.skip:focus { left: 8px; }
+
+.frame { max-width: 72rem; margin: 0 auto; padding: 0 var(--gutter); }
+
+/* Header */
+.top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding-top: 28px; padding-bottom: 28px;
+}
+.mark {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--display); font-weight: 600; font-size: 1.05rem;
+  letter-spacing: 0.01em; text-decoration: none;
+}
+.mark svg { width: 28px; height: 28px; }
+.top nav { display: flex; align-items: center; gap: 20px; font-size: 0.95rem; }
+.top nav a { text-decoration: none; }
+.top nav a:hover { text-decoration: underline; }
+.lang [aria-current="true"] { font-weight: 600; text-decoration: underline; }
+
+/* Hero */
+.hero { padding-top: clamp(24px, 6vw, 72px); }
+.hero h1 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(2.3rem, 6.4vw, 5.2rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  max-width: 12ch;
+  margin: 0;
+}
+.lead {
+  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+  max-width: var(--measure);
+  margin: 28px 0 0;
+}
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 32px; }
+.button {
+  display: inline-block;
+  background: var(--ink); color: var(--paper);
+  font-weight: 600; text-decoration: none;
+  padding: 14px 22px; border-radius: 999px;
+}
+.button:hover { background: var(--wire); color: #fff; }
+.status { color: var(--muted); font-size: 0.95rem; margin: 0; }
+.status::before {
+  content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 8px;
+  border-radius: 50%; background: var(--signal); vertical-align: 0.05em;
+}
+
+/* The wire drawing */
+.devices { margin: clamp(40px, 7vw, 80px) 0 0; }
+.devices svg { display: block; width: 100%; height: auto; overflow: visible; }
+.devices .outline { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; }
+.devices .screen { fill: #e4ebe7; }
+.devices .cable { fill: none; stroke: var(--wire); stroke-width: 3; stroke-linecap: round; }
+.devices .plug { fill: var(--wire); }
+.devices .packet { fill: var(--signal); }
+.devices .label { font-family: var(--body); font-size: 15px; fill: var(--muted); }
+
+.devices .cable.draw {
+  stroke-dasharray: 1; stroke-dashoffset: 1;
+  animation: draw 1.6s cubic-bezier(.6,.05,.3,1) 0.2s forwards;
+}
+@keyframes draw { to { stroke-dashoffset: 0; } }
+
+/* Rail: the wire continues down the page and every section hangs on it */
+.rail {
+  position: relative;
+  margin-top: 0;
+  padding-left: calc(var(--rail) + 8px);
+}
+.rail::before {
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0;
+  width: 4px; background: var(--wire);
+}
+.stop { position: relative; padding: clamp(56px, 8vw, 96px) 0 0; }
+.stop > h2 {
+  position: relative;
+  font-family: var(--display); font-weight: 600;
+  font-size: clamp(1.45rem, 2.6vw, 2.1rem);
+  line-height: 1.15; letter-spacing: -0.01em;
+  margin: 0 0 24px; max-width: 22ch;
+}
+.stop > h2::before {
+  content: ""; position: absolute;
+  left: calc(-1 * (var(--rail) + 8px) - 6.5px); top: 0.32em;
+  width: 17px; height: 17px; border-radius: 50%;
+  background: var(--paper); border: 3px solid var(--wire);
+}
+.stop > p { max-width: var(--measure); margin: 0 0 16px; }
+
+/* Feature lists: plain columns, no cards */
+.points {
+  list-style: none; margin: 8px 0 0; padding: 0;
+  display: grid; gap: 28px 48px;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+.points h3 { font-size: 1.1rem; font-weight: 600; margin: 0 0 6px; }
+.points p { margin: 0; color: var(--muted); max-width: 30rem; }
+
+.stop > .platforms { margin-top: 32px; color: var(--muted); max-width: none; }
+.platforms strong { color: var(--ink); font-weight: 600; }
+
+/* Roadmap: a real sequence, so it is numbered */
+.road { list-style: none; margin: 0; padding: 0; counter-reset: none; max-width: 44rem; }
+.road li {
+  display: grid; grid-template-columns: 3.2rem 1fr; gap: 4px 16px;
+  padding: 16px 0; border-top: 1px solid var(--hairline);
+}
+.road li:last-child { border-bottom: 1px solid var(--hairline); }
+.road .m { font-family: var(--display); font-weight: 600; color: var(--wire); }
+.road h3 { font-size: 1.05rem; font-weight: 600; margin: 0; }
+.road p { grid-column: 2; margin: 0; color: var(--muted); }
+.road .now { color: var(--ink); font-weight: 600; }
+.road .now::before {
+  content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px;
+  border-radius: 50%; background: var(--signal);
+}
+
+/* Footer: the wire ends in a plug */
+.end { padding: clamp(56px, 8vw, 96px) 0 48px; }
+.end .stop > h2::before { background: var(--wire); }
+.foot {
+  display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between;
+  color: var(--muted); font-size: 0.92rem;
+  padding: 40px 0 48px; margin-top: 56px; border-top: 1px solid var(--hairline);
+}
+.foot p { margin: 0; }
+
+@media (max-width: 640px) {
+  :root { --rail: 18px; }
+  .top nav { gap: 14px; }
+  .top .gh { display: none; }
+  .devices .label { font-size: 22px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .devices .cable.draw { animation: none; stroke-dashoffset: 0; }
+  .devices .packet { display: none; }
+}
+
+/* The wire ends in a plug */
+.rail::after {
+  content: ""; position: absolute; left: -5px; bottom: -16px;
+  width: 14px; height: 18px; border-radius: 3px; background: var(--wire);
+}
+.hero h1:lang(ru) { max-width: 15ch; }
