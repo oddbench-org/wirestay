@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wirestay: clipboard, files and notifications between your devices</title>
-<meta name="description" content="Wirestay links your Android phone with your Mac, Linux and Windows computers on your local network: shared clipboard, files and links, phone notifications on the desktop. Post-quantum encryption, no account, no cloud. Open source.">
+<meta name="description" content="Wirestay links your Android phone and your Mac, Linux and Windows computers on your local network: clipboard, files, notifications. No cloud. Open-source prototype.">
 <link rel="canonical" href="https://wirestay.app/">
 <link rel="alternate" hreflang="en" href="https://wirestay.app/">
 <link rel="alternate" hreflang="ru" href="https://wirestay.app/ru/">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wirestay">
 <meta property="og:title" content="Wirestay: your devices on one quiet wire">
-<meta property="og:description" content="Shared clipboard, files and links, phone notifications on the desktop. Android, macOS, Linux, Windows. Post-quantum encryption, no cloud.">
+<meta property="og:description" content="Shared clipboard, files and links, phone notifications on your computer. Android, macOS, Linux, Windows. Post-quantum encryption, no cloud. Early prototype.">
 <meta property="og:url" content="https://wirestay.app/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ru_RU">
@@ -31,7 +31,7 @@
   "@type": "SoftwareApplication",
   "name": "Wirestay",
   "url": "https://wirestay.app/",
-  "description": "Links your Android phone with your Mac, Linux and Windows computers on your local network: shared clipboard, files and links, phone notifications on the desktop. Post-quantum encryption, no account, no cloud.",
+  "description": "Links your Android phone with your Mac, Linux and Windows computers on your local network: shared clipboard, files and links, phone notifications on your computer. Post-quantum encryption, no account, no cloud. Early prototype, not ready for daily use.",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Android, macOS, Linux, Windows",
   "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -57,7 +57,7 @@
 <main id="main">
   <section class="frame hero">
     <h1>Your devices on one quiet wire</h1>
-    <p class="lead">Wirestay links your Android phone with your Mac, Linux and Windows computers over your own network. Copy on one, paste on another. Send files and links. See phone notifications on the desktop. No account, no cloud.</p>
+    <p class="lead">Wirestay links your Android phone with your Mac, Linux and Windows computers over your local network. Copy on one, paste on another. Send files and links. See phone notifications on the desktop. No account, no cloud.</p>
     <div class="actions">
       <a class="button" href="https://github.com/yujinio/wirestay">Follow on GitHub</a>
       <p class="status">Early prototype, not ready for daily use yet</p>
@@ -99,7 +99,7 @@
   <div class="frame">
     <div class="rail">
       <section class="stop" aria-labelledby="does">
-        <h2 id="does">What it does</h2>
+        <h2 id="does">What version 1 will do</h2>
         <ul class="points">
           <li>
             <h3>Shared clipboard</h3>
@@ -118,15 +118,15 @@
       </section>
 
       <section class="stop" aria-labelledby="private">
-        <h2 id="private">Private by construction</h2>
+        <h2 id="private">Private by design</h2>
         <ul class="points">
           <li>
             <h3>Post-quantum encryption</h3>
-            <p>Every connection uses QUIC with TLS 1.3 and the hybrid X25519MLKEM768 key exchange. There is no fallback to classic key exchange, so traffic recorded today stays sealed later.</p>
+            <p>Every connection uses QUIC with TLS 1.3 and the hybrid X25519MLKEM768 key exchange. There is no fallback to classic key exchange, so traffic recorded today is protected against decryption by a future quantum computer.</p>
           </li>
           <li>
             <h3>Pairing you can check</h3>
-            <p>Devices trust each other only after you compare a key fingerprint once. A device that was not paired cannot connect.</p>
+            <p>Devices trust each other only after you compare a key fingerprint once. A device that has not been paired cannot connect.</p>
           </li>
           <li>
             <h3>Nothing in between</h3>
@@ -137,31 +137,30 @@
 
       <section class="stop" aria-labelledby="quiet">
         <h2 id="quiet">Built to stay out of the way</h2>
-        <p>Wirestay keeps one connection open and reconnects by itself when a computer wakes up or your phone changes networks. It is designed to be easy on your phone's battery and data, and to stay quiet on networks that are not yours. One UDP port, nothing else.</p>
+        <p>Wirestay is designed to keep one connection open and reconnect by itself when a computer wakes up or your phone changes networks, to go easy on your phone's battery and data, and to stay quiet on networks that are not yours. One UDP port, nothing else.</p>
       </section>
 
       <section class="stop" aria-labelledby="road">
         <h2 id="road">Where it is now</h2>
         <ol class="road">
-          <li><span class="m">M0</span><h3>Prototype</h3><p><span class="now">In progress.</span> A Mac and an Android phone exchange text over QUIC with post-quantum key exchange; battery, traffic and reconnects are being measured.</p></li>
+          <li><span class="m">M0</span><h3>Prototype</h3><p><span class="now">In progress.</span> A Mac and an Android phone exchange text over QUIC with post-quantum key exchange; battery use, traffic and reconnection are being measured.</p></li>
           <li><span class="m">M1</span><h3>Core and protocol</h3><p>Two computers share the clipboard and files from the command line.</p></li>
           <li><span class="m">M2</span><h3>Android and macOS apps</h3><p>All features of the first version, ready for daily use.</p></li>
-          <li><span class="m">M3</span><h3>Linux</h3><p>All features, starting with Fedora KDE.</p></li>
+          <li><span class="m">M3</span><h3>Linux</h3><p>All features.</p></li>
           <li><span class="m">M4</span><h3>Windows</h3><p>All features.</p></li>
-          <li><span class="m">M5</span><h3>Release 1.0</h3><p>Long-run testing, documentation and packages.</p></li>
+          <li><span class="m">M5</span><h3>Release 1.0</h3><p>Long-term testing, documentation and packages.</p></li>
         </ol>
       </section>
 
       <section class="stop end" aria-labelledby="open">
         <h2 id="open">Open source</h2>
-        <p>Wirestay is free software under the Apache License 2.0. The code, the protocol and the progress are on GitHub.</p>
+        <p>Wirestay is written in Rust and released under the Apache License 2.0. Development is public on GitHub.</p>
         <div class="actions"><a class="button" href="https://github.com/yujinio/wirestay">Open the repository</a></div>
       </section>
     </div>
 
     <footer class="foot">
       <p>Wirestay</p>
-      <p><a href="ru/" lang="ru" hreflang="ru">Эта страница по-русски</a></p>
     </footer>
   </div>
 </main>

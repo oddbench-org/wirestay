@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wirestay: буфер обмена, файлы и уведомления между вашими устройствами</title>
-<meta name="description" content="Wirestay связывает телефон на Android с компьютерами на macOS, Linux и Windows в вашей локальной сети: общий буфер обмена, файлы и ссылки, уведомления телефона на компьютере. Постквантовое шифрование, без учётной записи и облака. Открытый код.">
+<title>Wirestay: буфер обмена, файлы и уведомления между устройствами</title>
+<meta name="description" content="Wirestay связывает телефон на Android и компьютеры на macOS, Linux и Windows по локальной сети: буфер обмена, файлы, уведомления. Без облака. Открытый код, ранний прототип.">
 <link rel="canonical" href="https://wirestay.app/ru/">
 <link rel="alternate" hreflang="en" href="https://wirestay.app/">
 <link rel="alternate" hreflang="ru" href="https://wirestay.app/ru/">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wirestay">
 <meta property="og:title" content="Wirestay: ваши устройства на одном тихом проводе">
-<meta property="og:description" content="Общий буфер обмена, файлы и ссылки, уведомления телефона на компьютере. Android, macOS, Linux, Windows. Постквантовое шифрование, без облака.">
+<meta property="og:description" content="Общий буфер обмена, файлы и ссылки, уведомления телефона на компьютере. Android, macOS, Linux, Windows. Постквантовое шифрование, без облака. Ранний прототип.">
 <meta property="og:url" content="https://wirestay.app/ru/">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:locale:alternate" content="en_US">
@@ -31,7 +31,7 @@
   "@type": "SoftwareApplication",
   "name": "Wirestay",
   "url": "https://wirestay.app/ru/",
-  "description": "Связывает телефон на Android с компьютерами на macOS, Linux и Windows в вашей локальной сети: общий буфер обмена, файлы и ссылки, уведомления телефона на компьютере. Постквантовое шифрование, без учётной записи и облака.",
+  "description": "Связывает телефон на Android с компьютерами на macOS, Linux и Windows в вашей локальной сети: общий буфер обмена, файлы и ссылки, уведомления телефона на компьютере. Постквантовое шифрование, без учётной записи и облака. Ранний прототип, для повседневного использования пока не готов.",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Android, macOS, Linux, Windows",
   "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -57,10 +57,10 @@
 <main id="main">
   <section class="frame hero">
     <h1>Ваши устройства на одном тихом проводе</h1>
-    <p class="lead">Wirestay связывает телефон на Android с компьютерами на Mac, Linux и Windows через вашу собственную сеть. Скопировали на одном — вставили на другом. Отправляйте файлы и ссылки. Уведомления телефона видны на компьютере. Без учётной записи и облака.</p>
+    <p class="lead">Wirestay связывает телефон на Android с компьютерами на macOS, Linux и Windows по локальной сети. Скопировали на одном — вставили на другом. Отправляйте файлы и ссылки. Уведомления телефона видны на компьютере. Без учётной записи и облака.</p>
     <div class="actions">
-      <a class="button" href="https://github.com/yujinio/wirestay">Следить на GitHub</a>
-      <p class="status">Ранний прототип, для ежедневного использования пока не готов</p>
+      <a class="button" href="https://github.com/yujinio/wirestay">Следить за проектом на GitHub</a>
+      <p class="status">Ранний прототип, для повседневного использования пока не готов</p>
     </div>
 
     <figure class="devices" aria-label="Телефон, ноутбук и настольный компьютер, соединённые одним проводом">
@@ -99,7 +99,7 @@
   <div class="frame">
     <div class="rail">
       <section class="stop" aria-labelledby="does">
-        <h2 id="does">Что умеет</h2>
+        <h2 id="does">Что будет уметь первая версия</h2>
         <ul class="points">
           <li>
             <h3>Общий буфер обмена</h3>
@@ -122,7 +122,7 @@
         <ul class="points">
           <li>
             <h3>Постквантовое шифрование</h3>
-            <p>Каждое соединение — это QUIC с TLS 1.3 и гибридным обменом ключами X25519MLKEM768. Отката к классическому обмену нет, поэтому записанный сегодня трафик не расшифруют и потом.</p>
+            <p>Каждое соединение — это QUIC с TLS 1.3 и гибридным обменом ключами X25519MLKEM768. Отката к классическому обмену нет, поэтому трафик, записанный сегодня, защищён и от расшифровки на будущем квантовом компьютере.</p>
           </li>
           <li>
             <h3>Сопряжение, которое можно проверить</h3>
@@ -130,23 +130,23 @@
           </li>
           <li>
             <h3>Никого посередине</h3>
-            <p>Устройства общаются напрямую. Ни учётной записи, ни сервера, ни облачного хранилища. В журналы не попадает ни скопированное, ни текст уведомлений, ни имена файлов.</p>
+            <p>Устройства общаются напрямую. Ни учётной записи, ни сервера, ни облачного хранилища. В журналы не попадают ни содержимое буфера обмена, ни текст уведомлений, ни имена файлов.</p>
           </li>
         </ul>
       </section>
 
       <section class="stop" aria-labelledby="quiet">
         <h2 id="quiet">Не мешает и не напоминает о себе</h2>
-        <p>Wirestay держит одно соединение и сам восстанавливает его, когда компьютер просыпается или телефон меняет сеть. Он задуман так, чтобы беречь батарею и трафик телефона и вести себя тихо в чужих сетях. Один порт UDP, больше ничего.</p>
+        <p>Wirestay задуман так, чтобы держать одно соединение и самому восстанавливать его, когда компьютер выходит из сна или телефон меняет сеть, беречь батарею и трафик телефона и вести себя тихо в чужих сетях. Один UDP-порт, больше ничего.</p>
       </section>
 
       <section class="stop" aria-labelledby="road">
         <h2 id="road">Где проект сейчас</h2>
         <ol class="road">
-          <li><span class="m">M0</span><h3>Прототип</h3><p><span class="now">Идёт сейчас.</span> Mac и телефон на Android обмениваются текстом по QUIC с постквантовым обменом ключами; измеряются расход батареи, трафик и восстановление связи.</p></li>
+          <li><span class="m">M0</span><h3>Прототип</h3><p><span class="now">В разработке.</span> Mac и телефон на Android обмениваются текстом по QUIC с постквантовым обменом ключами; измеряются расход батареи, трафик и восстановление связи.</p></li>
           <li><span class="m">M1</span><h3>Ядро и протокол</h3><p>Два компьютера обмениваются буфером и файлами из командной строки.</p></li>
-          <li><span class="m">M2</span><h3>Приложения для Android и macOS</h3><p>Все функции первой версии, готово к ежедневному использованию.</p></li>
-          <li><span class="m">M3</span><h3>Linux</h3><p>Все функции, начиная с Fedora KDE.</p></li>
+          <li><span class="m">M2</span><h3>Приложения для Android и macOS</h3><p>Все функции первой версии, готово к повседневному использованию.</p></li>
+          <li><span class="m">M3</span><h3>Linux</h3><p>Все функции.</p></li>
           <li><span class="m">M4</span><h3>Windows</h3><p>Все функции.</p></li>
           <li><span class="m">M5</span><h3>Выпуск 1.0</h3><p>Длительные испытания, документация и пакеты.</p></li>
         </ol>
@@ -154,14 +154,13 @@
 
       <section class="stop end" aria-labelledby="open">
         <h2 id="open">Открытый код</h2>
-        <p>Wirestay — свободная программа под лицензией Apache 2.0. Код, протокол и ход работы — на GitHub.</p>
+        <p>Wirestay написан на Rust и распространяется под лицензией Apache 2.0. Разработка ведётся открыто на GitHub.</p>
         <div class="actions"><a class="button" href="https://github.com/yujinio/wirestay">Открыть репозиторий</a></div>
       </section>
     </div>
 
     <footer class="foot">
       <p>Wirestay</p>
-      <p><a href="../" lang="en" hreflang="en">This page in English</a></p>
     </footer>
   </div>
 </main>
